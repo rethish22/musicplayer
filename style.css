@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #1db954, #191414);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Player Box */
+.player {
+    background: #111;
+    width: 300px;
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.player h2 {
+    color: #1db954;
+}
+
+.author {
+    font-size: 12px;
+    margin-bottom: 15px;
+    color: #ccc;
+}
+
+/* Album Image */
+.cover {
+    width: 100%;
+    border-radius: 15px;
+    margin: 15px 0;
+}
+
+/* Song Info */
+.artist {
+    font-size: 14px;
+    color: #ccc;
+    margin-bottom: 15px;
+}
+
+/* Progress Bar */
+.progress-container {
+    background: #333;
+    height: 5px;
+    border-radius: 10px;
+    margin: 15px 0;
+}
+
+.progress {
+    background: #1db954;
+    height: 100%;
+    width: 40%;
+    border-radius: 10px;
+}
+
+/* Controls */
+.controls {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 15px;
+}
+
+.controls button {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.controls .play {
+    background: #1db954;
+    padding: 10px 15px;
+    border-radius: 50%;
+    font-size: 22px;
+}
+
+.controls button:hover {
+    color: #1db954;
+}
+
+/* Responsive */
+@media (max-width: 400px) {
+    .player {
+        width: 90%;
+    }
+}
